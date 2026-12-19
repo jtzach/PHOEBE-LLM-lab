@@ -1,0 +1,72 @@
+ChoiceLab | Guided tour
+
+Narration by Kokoro, a synthetic voice.
+
+00:00  A question for a transport planner
+Imagine you're planning a bike sharing service. You know how many people might use it. But can you tell who they are?
+
+Welcome to ChoiceLab. Let's see what happens when we ask artificial intelligence to fill in missing answers in a travel survey.
+
+Just over a thousand people in Athens, Valencia, and the West Midlands each faced eight imaginary trips. For every trip, they picked a way to travel.
+
+00:25  Revealing personal history
+Here in the prompt lab, you choose what the model gets to see. Every score comes from an experiment we've already run.
+
+Let's hide all of this traveller's answers. The model still sees the trip details, a short profile, and completed surveys from other people.
+
+Look at Astra. With no personal history, it gets about thirty seven percent of the hidden choices right.
+
+Now, give it three of the traveller's own answers. See that jump? Astra now gets almost half right.
+
+Give it six answers, and accuracy reaches fifty two percent. Most of the gain came from those first three.
+
+For a fair comparison, we always score the same two trips within each round. One short, and one long.
+
+The traditional choice model, called history logit, still does better. It gets fifty six percent right. And even a simple count of past choices is competitive.
+
+01:18  What goes into a prompt?
+So what does the prompt look like? Here's a simplified example. The model sees some choices and has to supply the two missing ones.
+
+We also tried showing the original survey cards. Only the two smaller models took this test.
+
+Pictures made the requests much slower. Neither pictures nor the original wording gave a reliable improvement in accuracy.
+
+01:41  Examples from other people
+Now let's change the question. Could we reconstruct an entire survey for someone we've never heard from?
+
+Here we can choose how many complete surveys to share, how to select people, and how many responses to ask for at once.
+
+Smaller batches helped the models reproduce the mix of travel modes across groups, on average. You can compare the settings yourself.
+
+02:03  Cross-city transfer
+What if the survey is for a new city? Let's take Athens, with no local answers and no local totals.
+
+Switch to group overlap. This measures how closely the predicted mix of travel modes matches the survey within groups. Higher is better.
+
+Now add examples from Valencia and the West Midlands. For the small GPT model, overlap in Athens goes from about seventy three to eighty four percent.
+
+The benefit depends on what else we know. In the West Midlands, when we supplied local totals, adding outside examples actually reduced overlap.
+
+02:39  Matching area totals
+There's another way to use the totals. After prediction, we can adjust the probabilities until each area's numbers match exactly.
+
+For the combined language model predictions, group overlap rises to almost ninety four percent. That sounds reassuring. But let's go back to our planning question.
+
+02:58  Who chose shared vehicles?
+In the West Midlands, people picked shared vehicles on a hundred and four trips. How many of those choices came from people who didn't already use micromobility?
+
+The adjusted model expected about sixty one. The survey recorded just twenty four. The total was right, but it gave us the wrong picture of potential new users.
+
+03:19  Using AI to design a model
+Can a language model help in a different way? Astra suggested that travel time and cost might matter differently on longer trips.
+
+A statistical search found the same pattern. That's a promising use for these tools. Suggest an idea, then test it against human answers.
+
+03:36  Working with the evidence
+The full experiment library lets you check the evidence yourself. Each row describes a tested setting. Some rows reuse the same predictions.
+
+Filter by experiment, search for a model, and open a row to check exactly what it saw, how it scored, and where the numbers came from.
+
+03:54  Takeaway
+Here's what I'd take away. A few personal answers can help a lot. But before you trust a reconstructed survey, check the groups that matter for your decision.
+
